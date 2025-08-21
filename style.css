@@ -1,0 +1,11 @@
+.name {
+    text-align: center;
+}
+
+.namepara {
+    text-align: center;
+}
+
+.icon>span>a>img {
+    width: 30px;
+}
